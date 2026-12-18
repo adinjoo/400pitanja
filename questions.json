@@ -1,0 +1,4765 @@
+[
+  {
+    "id": "easy-1",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2022?",
+    "answer": "Argentina",
+    "accepted": [
+      "Argentina",
+      "argentina"
+    ]
+  },
+  {
+    "id": "easy-2",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2018?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "easy-3",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2014?",
+    "answer": "Njemačka",
+    "accepted": [
+      "Njemačka",
+      "njemacka",
+      "germany"
+    ]
+  },
+  {
+    "id": "easy-4",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2010?",
+    "answer": "Španija",
+    "accepted": [
+      "Španija",
+      "spanija",
+      "spain"
+    ]
+  },
+  {
+    "id": "easy-5",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2006?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "easy-6",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 2002?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "easy-7",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1998?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "easy-8",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1994?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "easy-9",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1990?",
+    "answer": "Zapadna Njemačka",
+    "accepted": [
+      "Zapadna Njemačka",
+      "zapadna njemacka",
+      "west germany"
+    ]
+  },
+  {
+    "id": "easy-10",
+    "level": "easy",
+    "question": "Koja reprezentacija je osvojila Svjetsko prvenstvo 1986?",
+    "answer": "Argentina",
+    "accepted": [
+      "Argentina",
+      "argentina"
+    ]
+  },
+  {
+    "id": "easy-11",
+    "level": "easy",
+    "question": "Koliko igrača jednog tima je na terenu na početku utakmice?",
+    "answer": "11",
+    "accepted": [
+      "11",
+      "jedanaest"
+    ]
+  },
+  {
+    "id": "easy-12",
+    "level": "easy",
+    "question": "Koliko traje regularna utakmica bez nadoknade?",
+    "answer": "90 minuta",
+    "accepted": [
+      "90 minuta",
+      "90",
+      "devedeset minuta"
+    ]
+  },
+  {
+    "id": "easy-13",
+    "level": "easy",
+    "question": "Kako se zove udarac s bijele tačke?",
+    "answer": "Penal",
+    "accepted": [
+      "Penal",
+      "jedanaesterac",
+      "penalty"
+    ]
+  },
+  {
+    "id": "easy-14",
+    "level": "easy",
+    "question": "Kako se zove igrač koji brani gol?",
+    "answer": "Golman",
+    "accepted": [
+      "Golman",
+      "vratar",
+      "čuvar mreže"
+    ]
+  },
+  {
+    "id": "easy-15",
+    "level": "easy",
+    "question": "Koji dio tijela golman smije koristiti u svom kaznenom prostoru?",
+    "answer": "Ruke",
+    "accepted": [
+      "Ruke",
+      "ruke"
+    ]
+  },
+  {
+    "id": "easy-16",
+    "level": "easy",
+    "question": "Koliko poluvremena ima standardna utakmica?",
+    "answer": "2",
+    "accepted": [
+      "2",
+      "dva"
+    ]
+  },
+  {
+    "id": "easy-17",
+    "level": "easy",
+    "question": "Kako se zove takmičenje reprezentacija Evrope?",
+    "answer": "EURO",
+    "accepted": [
+      "EURO",
+      "euro",
+      "evropsko prvenstvo"
+    ]
+  },
+  {
+    "id": "easy-18",
+    "level": "easy",
+    "question": "Kako se zove najveće svjetsko reprezentativno takmičenje?",
+    "answer": "Svjetsko prvenstvo",
+    "accepted": [
+      "Svjetsko prvenstvo",
+      "mundijal",
+      "world cup"
+    ]
+  },
+  {
+    "id": "easy-19",
+    "level": "easy",
+    "question": "Koja je reprezentacija poznata kao Azzurri?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "easy-20",
+    "level": "easy",
+    "question": "Koja reprezentacija nosi nadimak Seleção?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "easy-21",
+    "level": "easy",
+    "question": "Koja reprezentacija nosi nadimak Vatreni?",
+    "answer": "Hrvatska",
+    "accepted": [
+      "Hrvatska",
+      "hrvatska",
+      "croatia"
+    ]
+  },
+  {
+    "id": "easy-22",
+    "level": "easy",
+    "question": "Koja reprezentacija nosi nadimak Zmajevi?",
+    "answer": "Bosna i Hercegovina",
+    "accepted": [
+      "Bosna i Hercegovina",
+      "bih",
+      "bosna i hercegovina"
+    ]
+  },
+  {
+    "id": "easy-23",
+    "level": "easy",
+    "question": "Koja reprezentacija nosi nadimak Crveni đavoli?",
+    "answer": "Belgija",
+    "accepted": [
+      "Belgija",
+      "belgija",
+      "belgium"
+    ]
+  },
+  {
+    "id": "easy-24",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Camp Nou?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona",
+      "fc barcelona"
+    ]
+  },
+  {
+    "id": "easy-25",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Anfield?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "easy-26",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Santiago Bernabéu?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "easy-27",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Old Trafford?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "easy-28",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Stamford Bridge?",
+    "answer": "Chelsea",
+    "accepted": [
+      "Chelsea",
+      "chelsea"
+    ]
+  },
+  {
+    "id": "easy-29",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Emirates?",
+    "answer": "Arsenal",
+    "accepted": [
+      "Arsenal",
+      "arsenal"
+    ]
+  },
+  {
+    "id": "easy-30",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Etihad?",
+    "answer": "Manchester City",
+    "accepted": [
+      "Manchester City",
+      "manchester city",
+      "man city"
+    ]
+  },
+  {
+    "id": "easy-31",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Signal Iduna Park?",
+    "answer": "Borussia Dortmund",
+    "accepted": [
+      "Borussia Dortmund",
+      "borussia dortmund",
+      "dortmund"
+    ]
+  },
+  {
+    "id": "easy-32",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu Allianz Arena?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "easy-33",
+    "level": "easy",
+    "question": "Koji klub igra domaće utakmice na stadionu San Siro?",
+    "answer": "Milan ili Inter",
+    "accepted": [
+      "Milan ili Inter",
+      "milan",
+      "ac milan",
+      "inter",
+      "inter milan"
+    ]
+  },
+  {
+    "id": "easy-34",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Ajax?",
+    "answer": "Nizozemska",
+    "accepted": [
+      "Nizozemska",
+      "nizozemska",
+      "holandija",
+      "netherlands"
+    ]
+  },
+  {
+    "id": "easy-35",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Benfica?",
+    "answer": "Portugal",
+    "accepted": [
+      "Portugal",
+      "portugal"
+    ]
+  },
+  {
+    "id": "easy-36",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Celtic?",
+    "answer": "Škotska",
+    "accepted": [
+      "Škotska",
+      "skotska",
+      "scotland"
+    ]
+  },
+  {
+    "id": "easy-37",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Galatasaray?",
+    "answer": "Turska",
+    "accepted": [
+      "Turska",
+      "turska",
+      "turkey"
+    ]
+  },
+  {
+    "id": "easy-38",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Fenerbahçe?",
+    "answer": "Turska",
+    "accepted": [
+      "Turska",
+      "turska",
+      "turkey"
+    ]
+  },
+  {
+    "id": "easy-39",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Napoli?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "easy-40",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Marseille?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "easy-41",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Porto?",
+    "answer": "Portugal",
+    "accepted": [
+      "Portugal",
+      "portugal"
+    ]
+  },
+  {
+    "id": "easy-42",
+    "level": "easy",
+    "question": "Koja je država domaćin kluba Shakhtar Donetsk?",
+    "answer": "Ukrajina",
+    "accepted": [
+      "Ukrajina",
+      "ukrajina",
+      "ukraine"
+    ]
+  },
+  {
+    "id": "easy-43",
+    "level": "easy",
+    "question": "Koji igrač je poznat po nadimku CR7?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "easy-44",
+    "level": "easy",
+    "question": "Koji igrač je poznat po nadimku La Pulga?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "easy-45",
+    "level": "easy",
+    "question": "Koji bivši brazilski igrač je poznat kao O Fenômeno?",
+    "answer": "Ronaldo Nazário",
+    "accepted": [
+      "Ronaldo Nazário",
+      "ronaldo nazario",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "easy-46",
+    "level": "easy",
+    "question": "Koji francuski napadač je poznat kao Zizou?",
+    "answer": "Zinedine Zidane",
+    "accepted": [
+      "Zinedine Zidane",
+      "zinedine zidane",
+      "zidane"
+    ]
+  },
+  {
+    "id": "easy-47",
+    "level": "easy",
+    "question": "Koji egipatski napadač igrao je za Liverpool i nosi nadimak Egipatski kralj?",
+    "answer": "Mohamed Salah",
+    "accepted": [
+      "Mohamed Salah",
+      "mohamed salah",
+      "salah"
+    ]
+  },
+  {
+    "id": "easy-48",
+    "level": "easy",
+    "question": "Koji norveški napadač igra za Manchester City i preziva se Haaland?",
+    "answer": "Erling Haaland",
+    "accepted": [
+      "Erling Haaland",
+      "erling haaland",
+      "haaland"
+    ]
+  },
+  {
+    "id": "easy-49",
+    "level": "easy",
+    "question": "Koji hrvatski veznjak osvojio je Zlatnu loptu 2018?",
+    "answer": "Luka Modrić",
+    "accepted": [
+      "Luka Modrić",
+      "luka modric",
+      "modric"
+    ]
+  },
+  {
+    "id": "easy-50",
+    "level": "easy",
+    "question": "Koji argentinski igrač nosi broj 10 i osvojio je SP 2022?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "easy-51",
+    "level": "easy",
+    "question": "Koja država je osvojila prvo Svjetsko prvenstvo 1930?",
+    "answer": "Urugvaj",
+    "accepted": [
+      "Urugvaj",
+      "urugvaj",
+      "uruguay"
+    ]
+  },
+  {
+    "id": "easy-52",
+    "level": "easy",
+    "question": "Koji klub je poznat kao Stara dama?",
+    "answer": "Juventus",
+    "accepted": [
+      "Juventus",
+      "juventus"
+    ]
+  },
+  {
+    "id": "easy-53",
+    "level": "easy",
+    "question": "Koji klub je poznat kao Kraljevski klub?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "easy-54",
+    "level": "easy",
+    "question": "Koji klub je poznat kao Crveni?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "easy-55",
+    "level": "easy",
+    "question": "Koji klub iz Mostara nosi crvenu boju i nadimak Rođeni?",
+    "answer": "Velež",
+    "accepted": [
+      "Velež",
+      "velez",
+      "velez mostar"
+    ]
+  },
+  {
+    "id": "easy-56",
+    "level": "easy",
+    "question": "Koji klub iz Mostara nosi plavo-bijele boje?",
+    "answer": "Zrinjski",
+    "accepted": [
+      "Zrinjski",
+      "zrinjski",
+      "hsk zrinjski"
+    ]
+  },
+  {
+    "id": "easy-57",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 2020, odigran 2021?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "easy-58",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 2016?",
+    "answer": "Portugal",
+    "accepted": [
+      "Portugal",
+      "portugal"
+    ]
+  },
+  {
+    "id": "easy-59",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 2012?",
+    "answer": "Španija",
+    "accepted": [
+      "Španija",
+      "spanija",
+      "spain"
+    ]
+  },
+  {
+    "id": "easy-60",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 2008?",
+    "answer": "Španija",
+    "accepted": [
+      "Španija",
+      "spanija",
+      "spain"
+    ]
+  },
+  {
+    "id": "easy-61",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 2004?",
+    "answer": "Grčka",
+    "accepted": [
+      "Grčka",
+      "grcka",
+      "greece"
+    ]
+  },
+  {
+    "id": "easy-62",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 2000?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "easy-63",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 1996?",
+    "answer": "Njemačka",
+    "accepted": [
+      "Njemačka",
+      "njemacka",
+      "germany"
+    ]
+  },
+  {
+    "id": "easy-64",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 1992?",
+    "answer": "Danska",
+    "accepted": [
+      "Danska",
+      "danska",
+      "denmark"
+    ]
+  },
+  {
+    "id": "easy-65",
+    "level": "easy",
+    "question": "Koja država je osvojila EURO 1988?",
+    "answer": "Nizozemska",
+    "accepted": [
+      "Nizozemska",
+      "nizozemska",
+      "holandija",
+      "netherlands"
+    ]
+  },
+  {
+    "id": "easy-66",
+    "level": "easy",
+    "question": "Koji je nadimak reprezentacije Engleske?",
+    "answer": "The Three Lions",
+    "accepted": [
+      "The Three Lions",
+      "three lions",
+      "tri lava"
+    ]
+  },
+  {
+    "id": "easy-67",
+    "level": "easy",
+    "question": "Koji je nadimak reprezentacije Njemačke?",
+    "answer": "Die Mannschaft",
+    "accepted": [
+      "Die Mannschaft",
+      "die mannschaft"
+    ]
+  },
+  {
+    "id": "easy-68",
+    "level": "easy",
+    "question": "Koji je nadimak reprezentacije Portugala?",
+    "answer": "Seleção das Quinas",
+    "accepted": [
+      "Seleção das Quinas",
+      "selecao das quinas"
+    ]
+  },
+  {
+    "id": "easy-69",
+    "level": "easy",
+    "question": "Kako se zove evropsko klupsko takmičenje koje je najjače?",
+    "answer": "Liga prvaka",
+    "accepted": [
+      "Liga prvaka",
+      "liga prvaka",
+      "uefa champions league",
+      "champions league"
+    ]
+  },
+  {
+    "id": "easy-70",
+    "level": "easy",
+    "question": "Koliko bodova ekipa dobije za pobjedu u ligaškoj utakmici?",
+    "answer": "3",
+    "accepted": [
+      "3",
+      "tri"
+    ]
+  },
+  {
+    "id": "easy-71",
+    "level": "easy",
+    "question": "Koliko bodova ekipa dobije za neriješen rezultat?",
+    "answer": "1",
+    "accepted": [
+      "1",
+      "jedan"
+    ]
+  },
+  {
+    "id": "easy-72",
+    "level": "easy",
+    "question": "Kako se zove situacija kada igrač postigne tri gola na utakmici?",
+    "answer": "Hat-trick",
+    "accepted": [
+      "Hat-trick",
+      "het trik",
+      "hat trick"
+    ]
+  },
+  {
+    "id": "easy-73",
+    "level": "easy",
+    "question": "Kako se zove udarac iz ugla?",
+    "answer": "Korner",
+    "accepted": [
+      "Korner",
+      "udarac iz ugla",
+      "corner"
+    ]
+  },
+  {
+    "id": "easy-74",
+    "level": "easy",
+    "question": "Kako se zove kada lopta pređe gol-liniju između stativa i ispod prečke?",
+    "answer": "Gol",
+    "accepted": [
+      "Gol",
+      "pogodak"
+    ]
+  },
+  {
+    "id": "easy-75",
+    "level": "easy",
+    "question": "Koja pozicija najčešće igra ispred odbrane i organizuje napade?",
+    "answer": "Vezni igrač",
+    "accepted": [
+      "Vezni igrač",
+      "veznjak",
+      "midfielder"
+    ]
+  },
+  {
+    "id": "easy-76",
+    "level": "easy",
+    "question": "Koja pozicija igra na bokovima odbrane?",
+    "answer": "Bek",
+    "accepted": [
+      "Bek",
+      "lijevi bek",
+      "desni bek",
+      "fullback"
+    ]
+  },
+  {
+    "id": "easy-77",
+    "level": "easy",
+    "question": "Koja pozicija je najbliža protivničkom golu?",
+    "answer": "Napadač",
+    "accepted": [
+      "Napadač",
+      "špic",
+      "centarfor",
+      "striker"
+    ]
+  },
+  {
+    "id": "easy-78",
+    "level": "easy",
+    "question": "Koja boja kartona znači isključenje?",
+    "answer": "Crveni",
+    "accepted": [
+      "Crveni",
+      "crveni karton"
+    ]
+  },
+  {
+    "id": "easy-79",
+    "level": "easy",
+    "question": "Koja boja kartona je opomena?",
+    "answer": "Žuti",
+    "accepted": [
+      "Žuti",
+      "zuti",
+      "žuti karton"
+    ]
+  },
+  {
+    "id": "easy-80",
+    "level": "easy",
+    "question": "Kako se zove sudija koji prati utakmicu uz aut-liniju?",
+    "answer": "Pomoćni sudija",
+    "accepted": [
+      "Pomoćni sudija",
+      "linijski sudija"
+    ]
+  },
+  {
+    "id": "easy-81",
+    "level": "easy",
+    "question": "Kako se zove tehnologija za provjeru sudijskih odluka?",
+    "answer": "VAR",
+    "accepted": [
+      "VAR",
+      "video assistant referee"
+    ]
+  },
+  {
+    "id": "easy-82",
+    "level": "easy",
+    "question": "Kako se zove prostor ispred gola u kojem golman smije igrati rukom?",
+    "answer": "Kazneni prostor",
+    "accepted": [
+      "Kazneni prostor",
+      "šesnaesterac",
+      "sesnaesterac"
+    ]
+  },
+  {
+    "id": "easy-83",
+    "level": "easy",
+    "question": "Koliko je širok gol u standardnom fudbalu?",
+    "answer": "7,32 metra",
+    "accepted": [
+      "7,32 metra",
+      "7.32",
+      "7,32"
+    ]
+  },
+  {
+    "id": "easy-84",
+    "level": "easy",
+    "question": "Koliko je visok standardni fudbalski gol?",
+    "answer": "2,44 metra",
+    "accepted": [
+      "2,44 metra",
+      "2.44",
+      "2,44"
+    ]
+  },
+  {
+    "id": "easy-85",
+    "level": "easy",
+    "question": "Koji klub je iz Torina i igra u crno-bijelim dresovima?",
+    "answer": "Juventus",
+    "accepted": [
+      "Juventus",
+      "juventus"
+    ]
+  },
+  {
+    "id": "easy-86",
+    "level": "easy",
+    "question": "Koji klub iz Londona igra na stadionu Tottenham Hotspur Stadium?",
+    "answer": "Tottenham",
+    "accepted": [
+      "Tottenham",
+      "tottenham",
+      "tottenham hotspur"
+    ]
+  },
+  {
+    "id": "easy-87",
+    "level": "easy",
+    "question": "Koji klub iz Madrida igra na stadionu Metropolitano?",
+    "answer": "Atlético Madrid",
+    "accepted": [
+      "Atlético Madrid",
+      "atletico madrid",
+      "atletico"
+    ]
+  },
+  {
+    "id": "easy-88",
+    "level": "easy",
+    "question": "Koji klub iz Pariza igra na Parku prinčeva?",
+    "answer": "Paris Saint-Germain",
+    "accepted": [
+      "Paris Saint-Germain",
+      "psg",
+      "paris saint germain"
+    ]
+  },
+  {
+    "id": "easy-89",
+    "level": "easy",
+    "question": "Koji klub iz Istanbula ima žuto-crvene boje?",
+    "answer": "Galatasaray",
+    "accepted": [
+      "Galatasaray",
+      "galatasaray"
+    ]
+  },
+  {
+    "id": "easy-90",
+    "level": "easy",
+    "question": "Koji klub iz Amsterdama je poznat po akademiji De Toekomst?",
+    "answer": "Ajax",
+    "accepted": [
+      "Ajax",
+      "ajax"
+    ]
+  },
+  {
+    "id": "easy-91",
+    "level": "easy",
+    "question": "Koji klub iz Lisabona nosi nadimak Orlovi?",
+    "answer": "Benfica",
+    "accepted": [
+      "Benfica",
+      "benfica"
+    ]
+  },
+  {
+    "id": "easy-92",
+    "level": "easy",
+    "question": "Koji klub iz Glasgowa igra u zeleno-bijelim dresovima?",
+    "answer": "Celtic",
+    "accepted": [
+      "Celtic",
+      "celtic"
+    ]
+  },
+  {
+    "id": "easy-93",
+    "level": "easy",
+    "question": "Koja država je poznata po ligi La Liga?",
+    "answer": "Španija",
+    "accepted": [
+      "Španija",
+      "spanija",
+      "spain"
+    ]
+  },
+  {
+    "id": "easy-94",
+    "level": "easy",
+    "question": "Koja država je poznata po ligi Premier League?",
+    "answer": "Engleska",
+    "accepted": [
+      "Engleska",
+      "engleska",
+      "england"
+    ]
+  },
+  {
+    "id": "easy-95",
+    "level": "easy",
+    "question": "Koja država je poznata po ligi Bundesliga?",
+    "answer": "Njemačka",
+    "accepted": [
+      "Njemačka",
+      "njemacka",
+      "germany"
+    ]
+  },
+  {
+    "id": "easy-96",
+    "level": "easy",
+    "question": "Koja država je poznata po ligi Serie A?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "easy-97",
+    "level": "easy",
+    "question": "Koja država je poznata po ligi Ligue 1?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "easy-98",
+    "level": "easy",
+    "question": "Koji je sport u kojem se koristi ofsajd?",
+    "answer": "Fudbal",
+    "accepted": [
+      "Fudbal",
+      "nogomet",
+      "football"
+    ]
+  },
+  {
+    "id": "easy-99",
+    "level": "easy",
+    "question": "Koja reprezentacija igra domaće utakmice na stadionu Wembley?",
+    "answer": "Engleska",
+    "accepted": [
+      "Engleska",
+      "engleska",
+      "england"
+    ]
+  },
+  {
+    "id": "easy-100",
+    "level": "easy",
+    "question": "Koji grad je dom klubova Real Madrid i Atlético Madrid?",
+    "answer": "Madrid",
+    "accepted": [
+      "Madrid",
+      "madrid"
+    ]
+  },
+  {
+    "id": "medium-1",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2023?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-2",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2022?",
+    "answer": "Karim Benzema",
+    "accepted": [
+      "Karim Benzema",
+      "karim benzema",
+      "benzema"
+    ]
+  },
+  {
+    "id": "medium-3",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2021?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-4",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2019?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-5",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2018?",
+    "answer": "Luka Modrić",
+    "accepted": [
+      "Luka Modrić",
+      "luka modric",
+      "modric"
+    ]
+  },
+  {
+    "id": "medium-6",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2017?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "medium-7",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2016?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "medium-8",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2015?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-9",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2014?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "medium-10",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2013?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "medium-11",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2012?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-12",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2011?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-13",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2010?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-14",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2009?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "medium-15",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2008?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "medium-16",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2007?",
+    "answer": "Kaká",
+    "accepted": [
+      "Kaká",
+      "kaka"
+    ]
+  },
+  {
+    "id": "medium-17",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2006?",
+    "answer": "Fabio Cannavaro",
+    "accepted": [
+      "Fabio Cannavaro",
+      "fabio cannavaro",
+      "cannavaro"
+    ]
+  },
+  {
+    "id": "medium-18",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2005?",
+    "answer": "Ronaldinho",
+    "accepted": [
+      "Ronaldinho",
+      "ronaldinho"
+    ]
+  },
+  {
+    "id": "medium-19",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2004?",
+    "answer": "Andriy Shevchenko",
+    "accepted": [
+      "Andriy Shevchenko",
+      "andriy shevchenko",
+      "shevchenko"
+    ]
+  },
+  {
+    "id": "medium-20",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2003?",
+    "answer": "Pavel Nedvěd",
+    "accepted": [
+      "Pavel Nedvěd",
+      "pavel nedved",
+      "nedved"
+    ]
+  },
+  {
+    "id": "medium-21",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1978?",
+    "answer": "Argentina",
+    "accepted": [
+      "Argentina",
+      "argentina"
+    ]
+  },
+  {
+    "id": "medium-22",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1974?",
+    "answer": "Zapadna Njemačka",
+    "accepted": [
+      "Zapadna Njemačka",
+      "zapadna njemacka",
+      "west germany"
+    ]
+  },
+  {
+    "id": "medium-23",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1970?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "medium-24",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1966?",
+    "answer": "Engleska",
+    "accepted": [
+      "Engleska",
+      "engleska",
+      "england"
+    ]
+  },
+  {
+    "id": "medium-25",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1962?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "medium-26",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1958?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "medium-27",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1954?",
+    "answer": "Zapadna Njemačka",
+    "accepted": [
+      "Zapadna Njemačka",
+      "zapadna njemacka",
+      "west germany"
+    ]
+  },
+  {
+    "id": "medium-28",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1950?",
+    "answer": "Urugvaj",
+    "accepted": [
+      "Urugvaj",
+      "urugvaj",
+      "uruguay"
+    ]
+  },
+  {
+    "id": "medium-29",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1934?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "medium-30",
+    "level": "medium",
+    "question": "Ko je osvojio Svjetsko prvenstvo 1938?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "medium-31",
+    "level": "medium",
+    "question": "Ko je osvojio EURO 1984?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "medium-32",
+    "level": "medium",
+    "question": "Ko je osvojio EURO 1980?",
+    "answer": "Zapadna Njemačka",
+    "accepted": [
+      "Zapadna Njemačka",
+      "zapadna njemacka",
+      "west germany"
+    ]
+  },
+  {
+    "id": "medium-33",
+    "level": "medium",
+    "question": "Ko je osvojio EURO 1976?",
+    "answer": "Čehoslovačka",
+    "accepted": [
+      "Čehoslovačka",
+      "cehoslovacka",
+      "czechoslovakia"
+    ]
+  },
+  {
+    "id": "medium-34",
+    "level": "medium",
+    "question": "Ko je osvojio EURO 1972?",
+    "answer": "Zapadna Njemačka",
+    "accepted": [
+      "Zapadna Njemačka",
+      "zapadna njemacka",
+      "west germany"
+    ]
+  },
+  {
+    "id": "medium-35",
+    "level": "medium",
+    "question": "Ko je osvojio EURO 1968?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "medium-36",
+    "level": "medium",
+    "question": "Ko je osvojio EURO 1964?",
+    "answer": "Španija",
+    "accepted": [
+      "Španija",
+      "spanija",
+      "spain"
+    ]
+  },
+  {
+    "id": "medium-37",
+    "level": "medium",
+    "question": "Ko je osvojio EURO 1960?",
+    "answer": "Sovjetski Savez",
+    "accepted": [
+      "Sovjetski Savez",
+      "sovjetski savez",
+      "ussr"
+    ]
+  },
+  {
+    "id": "medium-38",
+    "level": "medium",
+    "question": "Koji klub je osvojio prvo izdanje Kupa evropskih šampiona 1956?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-39",
+    "level": "medium",
+    "question": "Koji klub je prvi osvojio pet uzastopnih titula Kupa evropskih šampiona?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-40",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1999?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "medium-41",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2005?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "medium-42",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2012?",
+    "answer": "Chelsea",
+    "accepted": [
+      "Chelsea",
+      "chelsea"
+    ]
+  },
+  {
+    "id": "medium-43",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2013?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "medium-44",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2014?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-45",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2015?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona",
+      "fc barcelona"
+    ]
+  },
+  {
+    "id": "medium-46",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2016?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-47",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2017?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-48",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2018?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-49",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2019?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "medium-50",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2020?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "medium-51",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2021?",
+    "answer": "Chelsea",
+    "accepted": [
+      "Chelsea",
+      "chelsea"
+    ]
+  },
+  {
+    "id": "medium-52",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2022?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-53",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2023?",
+    "answer": "Manchester City",
+    "accepted": [
+      "Manchester City",
+      "manchester city",
+      "man city"
+    ]
+  },
+  {
+    "id": "medium-54",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2024?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-55",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2009?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona",
+      "fc barcelona"
+    ]
+  },
+  {
+    "id": "medium-56",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2010?",
+    "answer": "Inter",
+    "accepted": [
+      "Inter",
+      "inter",
+      "inter milan"
+    ]
+  },
+  {
+    "id": "medium-57",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2011?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona",
+      "fc barcelona"
+    ]
+  },
+  {
+    "id": "medium-58",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2008?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "medium-59",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2007?",
+    "answer": "Milan",
+    "accepted": [
+      "Milan",
+      "milan",
+      "ac milan"
+    ]
+  },
+  {
+    "id": "medium-60",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2006?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona",
+      "fc barcelona"
+    ]
+  },
+  {
+    "id": "medium-61",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2004?",
+    "answer": "Porto",
+    "accepted": [
+      "Porto",
+      "porto"
+    ]
+  },
+  {
+    "id": "medium-62",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2003?",
+    "answer": "Milan",
+    "accepted": [
+      "Milan",
+      "milan",
+      "ac milan"
+    ]
+  },
+  {
+    "id": "medium-63",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2002?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-64",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2001?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "medium-65",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2000?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-66",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1997?",
+    "answer": "Borussia Dortmund",
+    "accepted": [
+      "Borussia Dortmund",
+      "borussia dortmund",
+      "dortmund"
+    ]
+  },
+  {
+    "id": "medium-67",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1996?",
+    "answer": "Juventus",
+    "accepted": [
+      "Juventus",
+      "juventus"
+    ]
+  },
+  {
+    "id": "medium-68",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1995?",
+    "answer": "Ajax",
+    "accepted": [
+      "Ajax",
+      "ajax"
+    ]
+  },
+  {
+    "id": "medium-69",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1994?",
+    "answer": "Milan",
+    "accepted": [
+      "Milan",
+      "milan",
+      "ac milan"
+    ]
+  },
+  {
+    "id": "medium-70",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1993?",
+    "answer": "Marseille",
+    "accepted": [
+      "Marseille",
+      "marseille",
+      "olympique marseille"
+    ]
+  },
+  {
+    "id": "medium-71",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1992?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona",
+      "fc barcelona"
+    ]
+  },
+  {
+    "id": "medium-72",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1991?",
+    "answer": "Crvena zvezda",
+    "accepted": [
+      "Crvena zvezda",
+      "crvena zvezda",
+      "red star belgrade"
+    ]
+  },
+  {
+    "id": "medium-73",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1990?",
+    "answer": "Milan",
+    "accepted": [
+      "Milan",
+      "milan",
+      "ac milan"
+    ]
+  },
+  {
+    "id": "medium-74",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1989?",
+    "answer": "Milan",
+    "accepted": [
+      "Milan",
+      "milan",
+      "ac milan"
+    ]
+  },
+  {
+    "id": "medium-75",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1988?",
+    "answer": "PSV Eindhoven",
+    "accepted": [
+      "PSV Eindhoven",
+      "psv",
+      "psv eindhoven"
+    ]
+  },
+  {
+    "id": "medium-76",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1987?",
+    "answer": "Porto",
+    "accepted": [
+      "Porto",
+      "porto"
+    ]
+  },
+  {
+    "id": "medium-77",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1986?",
+    "answer": "Steaua București",
+    "accepted": [
+      "Steaua București",
+      "steaua bucuresti",
+      "steaua"
+    ]
+  },
+  {
+    "id": "medium-78",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1985?",
+    "answer": "Juventus",
+    "accepted": [
+      "Juventus",
+      "juventus"
+    ]
+  },
+  {
+    "id": "medium-79",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1984?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "medium-80",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1983?",
+    "answer": "Hamburger SV",
+    "accepted": [
+      "Hamburger SV",
+      "hamburger sv",
+      "hamburg"
+    ]
+  },
+  {
+    "id": "medium-81",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1982?",
+    "answer": "Aston Villa",
+    "accepted": [
+      "Aston Villa",
+      "aston villa"
+    ]
+  },
+  {
+    "id": "medium-82",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1981?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "medium-83",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1980?",
+    "answer": "Nottingham Forest",
+    "accepted": [
+      "Nottingham Forest",
+      "nottingham forest"
+    ]
+  },
+  {
+    "id": "medium-84",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1979?",
+    "answer": "Nottingham Forest",
+    "accepted": [
+      "Nottingham Forest",
+      "nottingham forest"
+    ]
+  },
+  {
+    "id": "medium-85",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1978?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "medium-86",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1977?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "medium-87",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1976?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "medium-88",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1975?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "medium-89",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1973?",
+    "answer": "Ajax",
+    "accepted": [
+      "Ajax",
+      "ajax"
+    ]
+  },
+  {
+    "id": "medium-90",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1972?",
+    "answer": "Ajax",
+    "accepted": [
+      "Ajax",
+      "ajax"
+    ]
+  },
+  {
+    "id": "medium-91",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1971?",
+    "answer": "Ajax",
+    "accepted": [
+      "Ajax",
+      "ajax"
+    ]
+  },
+  {
+    "id": "medium-92",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1970?",
+    "answer": "Feyenoord",
+    "accepted": [
+      "Feyenoord",
+      "feyenoord"
+    ]
+  },
+  {
+    "id": "medium-93",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1969?",
+    "answer": "Milan",
+    "accepted": [
+      "Milan",
+      "milan",
+      "ac milan"
+    ]
+  },
+  {
+    "id": "medium-94",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1968?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "medium-95",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1967?",
+    "answer": "Celtic",
+    "accepted": [
+      "Celtic",
+      "celtic"
+    ]
+  },
+  {
+    "id": "medium-96",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1966?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "medium-97",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1965?",
+    "answer": "Inter",
+    "accepted": [
+      "Inter",
+      "inter",
+      "inter milan"
+    ]
+  },
+  {
+    "id": "medium-98",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1964?",
+    "answer": "Inter",
+    "accepted": [
+      "Inter",
+      "inter",
+      "inter milan"
+    ]
+  },
+  {
+    "id": "medium-99",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1963?",
+    "answer": "Milan",
+    "accepted": [
+      "Milan",
+      "milan",
+      "ac milan"
+    ]
+  },
+  {
+    "id": "medium-100",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 1962?",
+    "answer": "Benfica",
+    "accepted": [
+      "Benfica",
+      "benfica"
+    ]
+  },
+  {
+    "id": "hard-1",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 2002?",
+    "answer": "Ronaldo Nazário",
+    "accepted": [
+      "Ronaldo Nazário",
+      "ronaldo nazario",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "hard-2",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 2006?",
+    "answer": "Miroslav Klose",
+    "accepted": [
+      "Miroslav Klose",
+      "miroslav klose",
+      "klose"
+    ]
+  },
+  {
+    "id": "hard-3",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 2010?",
+    "answer": "Thomas Müller",
+    "accepted": [
+      "Thomas Müller",
+      "thomas muller",
+      "muller"
+    ]
+  },
+  {
+    "id": "hard-4",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 2014?",
+    "answer": "James Rodríguez",
+    "accepted": [
+      "James Rodríguez",
+      "james rodriguez",
+      "james"
+    ]
+  },
+  {
+    "id": "hard-5",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 2018?",
+    "answer": "Harry Kane",
+    "accepted": [
+      "Harry Kane",
+      "harry kane",
+      "kane"
+    ]
+  },
+  {
+    "id": "hard-6",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 2022?",
+    "answer": "Kylian Mbappé",
+    "accepted": [
+      "Kylian Mbappé",
+      "kylian mbappe",
+      "mbappe"
+    ]
+  },
+  {
+    "id": "hard-7",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac EURO 2016?",
+    "answer": "Antoine Griezmann",
+    "accepted": [
+      "Antoine Griezmann",
+      "antoine griezmann",
+      "griezmann"
+    ]
+  },
+  {
+    "id": "hard-8",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac EURO 2020?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "hard-9",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac EURO 2024?",
+    "answer": "Dijelio je više igrača sa po 3 gola",
+    "accepted": [
+      "Dijelio je više igrača sa po 3 gola",
+      "dani olmo",
+      "harry kane",
+      "georges mikautadze",
+      "jamal musiala",
+      "cody gakpo",
+      "ivan schranz"
+    ]
+  },
+  {
+    "id": "hard-10",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1998?",
+    "answer": "Davor Šuker",
+    "accepted": [
+      "Davor Šuker",
+      "davor suker",
+      "suker"
+    ]
+  },
+  {
+    "id": "hard-11",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1994?",
+    "answer": "Oleg Salenko i Hristo Stoichkov",
+    "accepted": [
+      "Oleg Salenko i Hristo Stoichkov",
+      "oleg salenko",
+      "hristo stoichkov",
+      "stoichkov",
+      "salenko"
+    ]
+  },
+  {
+    "id": "hard-12",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1990?",
+    "answer": "Salvatore Schillaci",
+    "accepted": [
+      "Salvatore Schillaci",
+      "salvatore schillaci",
+      "schillaci"
+    ]
+  },
+  {
+    "id": "hard-13",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1986?",
+    "answer": "Gary Lineker",
+    "accepted": [
+      "Gary Lineker",
+      "gary lineker",
+      "lineker"
+    ]
+  },
+  {
+    "id": "hard-14",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1982?",
+    "answer": "Paolo Rossi",
+    "accepted": [
+      "Paolo Rossi",
+      "paolo rossi",
+      "rossi"
+    ]
+  },
+  {
+    "id": "hard-15",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1978?",
+    "answer": "Mario Kempes",
+    "accepted": [
+      "Mario Kempes",
+      "mario kempes",
+      "kempes"
+    ]
+  },
+  {
+    "id": "hard-16",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1974?",
+    "answer": "Grzegorz Lato",
+    "accepted": [
+      "Grzegorz Lato",
+      "grzegorz lato",
+      "lato"
+    ]
+  },
+  {
+    "id": "hard-17",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1970?",
+    "answer": "Gerd Müller",
+    "accepted": [
+      "Gerd Müller",
+      "gerd muller",
+      "muller"
+    ]
+  },
+  {
+    "id": "hard-18",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1966?",
+    "answer": "Eusébio",
+    "accepted": [
+      "Eusébio",
+      "eusebio"
+    ]
+  },
+  {
+    "id": "hard-19",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1962?",
+    "answer": "Šest igrača postiglo je po 4 gola",
+    "accepted": [
+      "Šest igrača postiglo je po 4 gola",
+      "garincha",
+      "vava",
+      "leonel sanchez",
+      "florian albert",
+      "valentin ivanov",
+      "drazan j erković"
+    ]
+  },
+  {
+    "id": "hard-20",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1958?",
+    "answer": "Just Fontaine",
+    "accepted": [
+      "Just Fontaine",
+      "just fontaine",
+      "fontaine"
+    ]
+  },
+  {
+    "id": "hard-21",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1954?",
+    "answer": "Sándor Kocsis",
+    "accepted": [
+      "Sándor Kocsis",
+      "sandor kocsis",
+      "kocsis"
+    ]
+  },
+  {
+    "id": "hard-22",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1950?",
+    "answer": "Ademir",
+    "accepted": [
+      "Ademir",
+      "ademir"
+    ]
+  },
+  {
+    "id": "hard-23",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1938?",
+    "answer": "Leônidas",
+    "accepted": [
+      "Leônidas",
+      "leonidas"
+    ]
+  },
+  {
+    "id": "hard-24",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1934?",
+    "answer": "Oldřich Nejedlý",
+    "accepted": [
+      "Oldřich Nejedlý",
+      "oldrich nejedly",
+      "nejedly"
+    ]
+  },
+  {
+    "id": "hard-25",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac Svjetskog prvenstva 1930?",
+    "answer": "Guillermo Stábile",
+    "accepted": [
+      "Guillermo Stábile",
+      "guillermo stabile",
+      "stabile"
+    ]
+  },
+  {
+    "id": "hard-26",
+    "level": "hard",
+    "question": "Koji golman je osvojio Zlatnu loptu 1963?",
+    "answer": "Lev Jašin",
+    "accepted": [
+      "Lev Jašin",
+      "lev yashin",
+      "lev jasjin",
+      "yashin"
+    ]
+  },
+  {
+    "id": "hard-27",
+    "level": "hard",
+    "question": "Koji igrač je postigao najviše golova na jednom Svjetskom prvenstvu?",
+    "answer": "Just Fontaine",
+    "accepted": [
+      "Just Fontaine",
+      "just fontaine",
+      "fontaine"
+    ]
+  },
+  {
+    "id": "hard-28",
+    "level": "hard",
+    "question": "Koji igrač je postigao najviše golova u historiji Svjetskih prvenstava?",
+    "answer": "Miroslav Klose",
+    "accepted": [
+      "Miroslav Klose",
+      "miroslav klose",
+      "klose"
+    ]
+  },
+  {
+    "id": "hard-29",
+    "level": "hard",
+    "question": "Koji igrač je postigao najviše golova u historiji Lige prvaka?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "hard-30",
+    "level": "hard",
+    "question": "Koji igrač ima najviše nastupa na Svjetskim prvenstvima?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "lionel messi",
+      "messi"
+    ]
+  },
+  {
+    "id": "hard-31",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1950 na Maracanãu?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "hard-32",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1954 poznato kao Čudo u Bernu?",
+    "answer": "Mađarska",
+    "accepted": [
+      "Mađarska",
+      "madjarska",
+      "hungary"
+    ]
+  },
+  {
+    "id": "hard-33",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1974?",
+    "answer": "Nizozemska",
+    "accepted": [
+      "Nizozemska",
+      "nizozemska",
+      "holandija",
+      "netherlands"
+    ]
+  },
+  {
+    "id": "hard-34",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1978?",
+    "answer": "Nizozemska",
+    "accepted": [
+      "Nizozemska",
+      "nizozemska",
+      "holandija",
+      "netherlands"
+    ]
+  },
+  {
+    "id": "hard-35",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1986?",
+    "answer": "Zapadna Njemačka",
+    "accepted": [
+      "Zapadna Njemačka",
+      "zapadna njemacka",
+      "west germany"
+    ]
+  },
+  {
+    "id": "hard-36",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1990?",
+    "answer": "Argentina",
+    "accepted": [
+      "Argentina",
+      "argentina"
+    ]
+  },
+  {
+    "id": "hard-37",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1994?",
+    "answer": "Italija",
+    "accepted": [
+      "Italija",
+      "italija",
+      "italy"
+    ]
+  },
+  {
+    "id": "hard-38",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 1998?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "hard-39",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 2002?",
+    "answer": "Njemačka",
+    "accepted": [
+      "Njemačka",
+      "njemacka",
+      "germany"
+    ]
+  },
+  {
+    "id": "hard-40",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 2006?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "hard-41",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 2010?",
+    "answer": "Nizozemska",
+    "accepted": [
+      "Nizozemska",
+      "nizozemska",
+      "holandija",
+      "netherlands"
+    ]
+  },
+  {
+    "id": "hard-42",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 2014?",
+    "answer": "Argentina",
+    "accepted": [
+      "Argentina",
+      "argentina"
+    ]
+  },
+  {
+    "id": "hard-43",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 2018?",
+    "answer": "Hrvatska",
+    "accepted": [
+      "Hrvatska",
+      "hrvatska",
+      "croatia"
+    ]
+  },
+  {
+    "id": "hard-44",
+    "level": "hard",
+    "question": "Koja reprezentacija je izgubila finale SP 2022?",
+    "answer": "Francuska",
+    "accepted": [
+      "Francuska",
+      "francuska",
+      "france"
+    ]
+  },
+  {
+    "id": "hard-45",
+    "level": "hard",
+    "question": "Koji trener je osvojio Ligu prvaka s Portom 2004?",
+    "answer": "José Mourinho",
+    "accepted": [
+      "José Mourinho",
+      "jose mourinho",
+      "mourinho"
+    ]
+  },
+  {
+    "id": "hard-46",
+    "level": "hard",
+    "question": "Koji trener je osvojio Ligu prvaka s Interom 2010?",
+    "answer": "José Mourinho",
+    "accepted": [
+      "José Mourinho",
+      "jose mourinho",
+      "mourinho"
+    ]
+  },
+  {
+    "id": "hard-47",
+    "level": "hard",
+    "question": "Koji trener je osvojio Ligu prvaka s Barcelonom 2009. i 2011?",
+    "answer": "Pep Guardiola",
+    "accepted": [
+      "Pep Guardiola",
+      "pep guardiola",
+      "guardiola"
+    ]
+  },
+  {
+    "id": "hard-48",
+    "level": "hard",
+    "question": "Koji trener je osvojio Ligu prvaka s Milanom 2003. i 2007?",
+    "answer": "Carlo Ancelotti",
+    "accepted": [
+      "Carlo Ancelotti",
+      "carlo ancelotti",
+      "ancelotti"
+    ]
+  },
+  {
+    "id": "hard-49",
+    "level": "hard",
+    "question": "Koji trener je vodio Real Madrid do tri uzastopne Lige prvaka 2016–2018?",
+    "answer": "Zinedine Zidane",
+    "accepted": [
+      "Zinedine Zidane",
+      "zinedine zidane",
+      "zidane"
+    ]
+  },
+  {
+    "id": "hard-50",
+    "level": "hard",
+    "question": "Koji trener je osvojio Ligu prvaka s Liverpoolom 2019?",
+    "answer": "Jürgen Klopp",
+    "accepted": [
+      "Jürgen Klopp",
+      "jurgen klopp",
+      "klopp"
+    ]
+  },
+  {
+    "id": "hard-51",
+    "level": "hard",
+    "question": "Koji trener je osvojio Ligu prvaka s Manchester Cityjem 2023?",
+    "answer": "Pep Guardiola",
+    "accepted": [
+      "Pep Guardiola",
+      "pep guardiola",
+      "guardiola"
+    ]
+  },
+  {
+    "id": "hard-52",
+    "level": "hard",
+    "question": "Koji trener je osvojio Svjetsko prvenstvo 2010 sa Španijom?",
+    "answer": "Vicente del Bosque",
+    "accepted": [
+      "Vicente del Bosque",
+      "vicente del bosque",
+      "del bosque"
+    ]
+  },
+  {
+    "id": "hard-53",
+    "level": "hard",
+    "question": "Koji trener je osvojio Svjetsko prvenstvo 2014 s Njemačkom?",
+    "answer": "Joachim Löw",
+    "accepted": [
+      "Joachim Löw",
+      "joachim low",
+      "low"
+    ]
+  },
+  {
+    "id": "hard-54",
+    "level": "hard",
+    "question": "Koji trener je osvojio Svjetsko prvenstvo 2018 s Francuskom?",
+    "answer": "Didier Deschamps",
+    "accepted": [
+      "Didier Deschamps",
+      "didier deschamps",
+      "deschamps"
+    ]
+  },
+  {
+    "id": "hard-55",
+    "level": "hard",
+    "question": "Koji trener je osvojio Svjetsko prvenstvo 2022 s Argentinom?",
+    "answer": "Lionel Scaloni",
+    "accepted": [
+      "Lionel Scaloni",
+      "lionel scaloni",
+      "scaloni"
+    ]
+  },
+  {
+    "id": "hard-56",
+    "level": "hard",
+    "question": "Koji klub je osvojio Kup UEFA 2001 nakon finala 5:4 protiv Alavésa?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "hard-57",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1986 kao Steaua București?",
+    "answer": "Steaua București",
+    "accepted": [
+      "Steaua București",
+      "steaua",
+      "steaua bucuresti"
+    ]
+  },
+  {
+    "id": "hard-58",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1991?",
+    "answer": "Crvena zvezda",
+    "accepted": [
+      "Crvena zvezda",
+      "crvena zvezda",
+      "red star belgrade"
+    ]
+  },
+  {
+    "id": "hard-59",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1982?",
+    "answer": "Aston Villa",
+    "accepted": [
+      "Aston Villa",
+      "aston villa"
+    ]
+  },
+  {
+    "id": "hard-60",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1970?",
+    "answer": "Feyenoord",
+    "accepted": [
+      "Feyenoord",
+      "feyenoord"
+    ]
+  },
+  {
+    "id": "hard-61",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1967?",
+    "answer": "Celtic",
+    "accepted": [
+      "Celtic",
+      "celtic"
+    ]
+  },
+  {
+    "id": "hard-62",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1961?",
+    "answer": "Benfica",
+    "accepted": [
+      "Benfica",
+      "benfica"
+    ]
+  },
+  {
+    "id": "hard-63",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1957?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "hard-64",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 1956?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "hard-65",
+    "level": "hard",
+    "question": "Koji je prvi britanski klub osvojio Kup evropskih šampiona?",
+    "answer": "Celtic",
+    "accepted": [
+      "Celtic",
+      "celtic"
+    ]
+  },
+  {
+    "id": "hard-66",
+    "level": "hard",
+    "question": "Koji je prvi klub koji je osvojio Ligu prvaka nakon promjene formata 1992?",
+    "answer": "Marseille",
+    "accepted": [
+      "Marseille",
+      "marseille"
+    ]
+  },
+  {
+    "id": "hard-67",
+    "level": "hard",
+    "question": "Koji klub je osvojio prvu sezonu Premier League 1992/93?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "hard-68",
+    "level": "hard",
+    "question": "Koji klub je završio sezonu Premier League 2003/04 bez poraza?",
+    "answer": "Arsenal",
+    "accepted": [
+      "Arsenal",
+      "arsenal"
+    ]
+  },
+  {
+    "id": "hard-69",
+    "level": "hard",
+    "question": "Koji klub je osvojio Premier League 2015/16?",
+    "answer": "Leicester City",
+    "accepted": [
+      "Leicester City",
+      "leicester",
+      "leicester city"
+    ]
+  },
+  {
+    "id": "hard-70",
+    "level": "hard",
+    "question": "Koji klub je osvojio Serie A 2000/01?",
+    "answer": "Roma",
+    "accepted": [
+      "Roma",
+      "roma",
+      "as roma"
+    ]
+  },
+  {
+    "id": "hard-71",
+    "level": "hard",
+    "question": "Koji klub je osvojio Bundesligu 2008/09?",
+    "answer": "Wolfsburg",
+    "accepted": [
+      "Wolfsburg",
+      "wolfsburg",
+      "vfl wolfsburg"
+    ]
+  },
+  {
+    "id": "hard-72",
+    "level": "hard",
+    "question": "Koji klub je osvojio La Ligu 2013/14?",
+    "answer": "Atlético Madrid",
+    "accepted": [
+      "Atlético Madrid",
+      "atletico madrid",
+      "atletico"
+    ]
+  },
+  {
+    "id": "hard-73",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligue 1 2011/12?",
+    "answer": "Montpellier",
+    "accepted": [
+      "Montpellier",
+      "montpellier"
+    ]
+  },
+  {
+    "id": "hard-74",
+    "level": "hard",
+    "question": "Koja reprezentacija je osvojila Afrički kup nacija 2019?",
+    "answer": "Alžir",
+    "accepted": [
+      "Alžir",
+      "alzir",
+      "algeria"
+    ]
+  },
+  {
+    "id": "hard-75",
+    "level": "hard",
+    "question": "Koja reprezentacija je osvojila Afrički kup nacija 2021, odigran 2022?",
+    "answer": "Senegal",
+    "accepted": [
+      "Senegal",
+      "senegal"
+    ]
+  },
+  {
+    "id": "hard-76",
+    "level": "hard",
+    "question": "Koja reprezentacija je osvojila Copa América 2021?",
+    "answer": "Argentina",
+    "accepted": [
+      "Argentina",
+      "argentina"
+    ]
+  },
+  {
+    "id": "hard-77",
+    "level": "hard",
+    "question": "Koja reprezentacija je osvojila Copa América 2019?",
+    "answer": "Brazil",
+    "accepted": [
+      "Brazil",
+      "brazil"
+    ]
+  },
+  {
+    "id": "hard-78",
+    "level": "hard",
+    "question": "Koja reprezentacija je osvojila Copa América 2015?",
+    "answer": "Čile",
+    "accepted": [
+      "Čile",
+      "cile",
+      "chile"
+    ]
+  },
+  {
+    "id": "hard-79",
+    "level": "hard",
+    "question": "Koja reprezentacija je osvojila Copa América 2016?",
+    "answer": "Čile",
+    "accepted": [
+      "Čile",
+      "cile",
+      "chile"
+    ]
+  },
+  {
+    "id": "hard-80",
+    "level": "hard",
+    "question": "Koji klub je osnovan 1899. i ima nadimak Blaugrana?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona"
+    ]
+  },
+  {
+    "id": "hard-81",
+    "level": "hard",
+    "question": "Koji klub je osnovan 1905. i ima nadimak The Blues?",
+    "answer": "Chelsea",
+    "accepted": [
+      "Chelsea",
+      "chelsea"
+    ]
+  },
+  {
+    "id": "hard-82",
+    "level": "hard",
+    "question": "Koji klub je osnovan 1886. i ima nadimak Gunners?",
+    "answer": "Arsenal",
+    "accepted": [
+      "Arsenal",
+      "arsenal"
+    ]
+  },
+  {
+    "id": "hard-83",
+    "level": "hard",
+    "question": "Koji klub je osnovan 1878. kao Newton Heath?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "hard-84",
+    "level": "hard",
+    "question": "Koji klub je osnovan 1892. nakon razlaza s Evertonom?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "hard-85",
+    "level": "hard",
+    "question": "Koji klub je osvojio englesku ligu 1994/95?",
+    "answer": "Blackburn Rovers",
+    "accepted": [
+      "Blackburn Rovers",
+      "blackburn rovers",
+      "blackburn"
+    ]
+  },
+  {
+    "id": "hard-86",
+    "level": "hard",
+    "question": "Koji klub je osvojio englesku ligu 1977/78?",
+    "answer": "Nottingham Forest",
+    "accepted": [
+      "Nottingham Forest",
+      "nottingham forest"
+    ]
+  },
+  {
+    "id": "hard-87",
+    "level": "hard",
+    "question": "Koji klub je osvojio englesku ligu 1975/76?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "hard-88",
+    "level": "hard",
+    "question": "Koji klub je osvojio Bundesligu 2006/07?",
+    "answer": "VfB Stuttgart",
+    "accepted": [
+      "VfB Stuttgart",
+      "vfb stuttgart",
+      "stuttgart"
+    ]
+  },
+  {
+    "id": "hard-89",
+    "level": "hard",
+    "question": "Koji klub je osvojio La Ligu 1999/2000?",
+    "answer": "Deportivo La Coruña",
+    "accepted": [
+      "Deportivo La Coruña",
+      "deportivo la coruna",
+      "deportivo"
+    ]
+  },
+  {
+    "id": "hard-90",
+    "level": "hard",
+    "question": "Koji klub je osvojio Serie A 1984/85?",
+    "answer": "Hellas Verona",
+    "accepted": [
+      "Hellas Verona",
+      "hellas verona",
+      "verona"
+    ]
+  },
+  {
+    "id": "hard-91",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligue 1 1998/99?",
+    "answer": "Bordeaux",
+    "accepted": [
+      "Bordeaux",
+      "bordeaux",
+      "girondins de bordeaux"
+    ]
+  },
+  {
+    "id": "hard-92",
+    "level": "hard",
+    "question": "Koji je klub osvojio Kup pobjednika kupova 1987?",
+    "answer": "Ajax",
+    "accepted": [
+      "Ajax",
+      "ajax"
+    ]
+  },
+  {
+    "id": "hard-93",
+    "level": "hard",
+    "question": "Koji je klub osvojio Kup pobjednika kupova 1991?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "hard-94",
+    "level": "hard",
+    "question": "Koji je klub osvojio Kup pobjednika kupova 1995?",
+    "answer": "Real Zaragoza",
+    "accepted": [
+      "Real Zaragoza",
+      "real zaragoza",
+      "zaragoza"
+    ]
+  },
+  {
+    "id": "hard-95",
+    "level": "hard",
+    "question": "Koji je klub osvojio Kup pobjednika kupova 1999?",
+    "answer": "Lazio",
+    "accepted": [
+      "Lazio",
+      "lazio"
+    ]
+  },
+  {
+    "id": "hard-96",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac SP 1974?",
+    "answer": "Grzegorz Lato",
+    "accepted": [
+      "Grzegorz Lato",
+      "grzegorz lato",
+      "lato"
+    ]
+  },
+  {
+    "id": "hard-97",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac SP 1970?",
+    "answer": "Gerd Müller",
+    "accepted": [
+      "Gerd Müller",
+      "gerd muller",
+      "muller"
+    ]
+  },
+  {
+    "id": "hard-98",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac SP 1966?",
+    "answer": "Eusébio",
+    "accepted": [
+      "Eusébio",
+      "eusebio"
+    ]
+  },
+  {
+    "id": "hard-99",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac SP 1958?",
+    "answer": "Just Fontaine",
+    "accepted": [
+      "Just Fontaine",
+      "just fontaine",
+      "fontaine"
+    ]
+  },
+  {
+    "id": "hard-100",
+    "level": "hard",
+    "question": "Ko je bio najbolji strijelac SP 1954?",
+    "answer": "Sándor Kocsis",
+    "accepted": [
+      "Sándor Kocsis",
+      "sandor kocsis",
+      "kocsis"
+    ]
+  },
+  {
+    "id": "elite-1",
+    "level": "elite",
+    "question": "Ko je postigao najbrži gol u historiji Svjetskih prvenstava?",
+    "answer": "Hakan Şükür",
+    "accepted": [
+      "Hakan Şükür",
+      "hakan sukur",
+      "sukur"
+    ]
+  },
+  {
+    "id": "elite-2",
+    "level": "elite",
+    "question": "Koji igrač je postigao pet golova na jednoj utakmici Svjetskog prvenstva 1994?",
+    "answer": "Oleg Salenko",
+    "accepted": [
+      "Oleg Salenko",
+      "oleg salenko",
+      "salenko"
+    ]
+  },
+  {
+    "id": "elite-3",
+    "level": "elite",
+    "question": "Koji igrač je postigao gol u finalima SP 1998. i 2006?",
+    "answer": "Zinedine Zidane",
+    "accepted": [
+      "Zinedine Zidane",
+      "zinedine zidane",
+      "zidane"
+    ]
+  },
+  {
+    "id": "elite-4",
+    "level": "elite",
+    "question": "Koji igrač je postigao gol u finalima SP 2002. i 2014?",
+    "answer": "Nijedan igrač nije postigao gol u oba ta finala",
+    "accepted": [
+      "Nijedan igrač nije postigao gol u oba ta finala",
+      "niko",
+      "nijedan"
+    ]
+  },
+  {
+    "id": "elite-5",
+    "level": "elite",
+    "question": "Ko je bio kapiten Italije pri osvajanju SP 2006?",
+    "answer": "Fabio Cannavaro",
+    "accepted": [
+      "Fabio Cannavaro",
+      "fabio cannavaro",
+      "cannavaro"
+    ]
+  },
+  {
+    "id": "elite-6",
+    "level": "elite",
+    "question": "Koji golman je odbranio penal u finalu SP 1994 za Brazil?",
+    "answer": "Cláudio Taffarel",
+    "accepted": [
+      "Cláudio Taffarel",
+      "claudio taffarel",
+      "taffarel"
+    ]
+  },
+  {
+    "id": "elite-7",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu SP 2010?",
+    "answer": "Andrés Iniesta",
+    "accepted": [
+      "Andrés Iniesta",
+      "andres iniesta",
+      "iniesta"
+    ]
+  },
+  {
+    "id": "elite-8",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu SP 2014?",
+    "answer": "Mario Götze",
+    "accepted": [
+      "Mario Götze",
+      "mario gotze",
+      "gotze"
+    ]
+  },
+  {
+    "id": "elite-9",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu SP 2018?",
+    "answer": "Nije bilo jednog pobjedničkog strijelca; Francuska je pobijedila 4:2",
+    "accepted": [
+      "Nije bilo jednog pobjedničkog strijelca; Francuska je pobijedila 4:2",
+      "nema",
+      "francuska 4 2"
+    ]
+  },
+  {
+    "id": "elite-10",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu SP 2022?",
+    "answer": "Nije bilo jednog pobjedničkog strijelca; odlučivali su penali",
+    "accepted": [
+      "Nije bilo jednog pobjedničkog strijelca; odlučivali su penali",
+      "penali",
+      "nije bilo"
+    ]
+  },
+  {
+    "id": "elite-11",
+    "level": "elite",
+    "question": "Koji igrač je postigao jedini gol finala EURO 1996?",
+    "answer": "Oliver Bierhoff",
+    "accepted": [
+      "Oliver Bierhoff",
+      "oliver bierhoff",
+      "bierhoff"
+    ]
+  },
+  {
+    "id": "elite-12",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu EURO 2000?",
+    "answer": "David Trezeguet",
+    "accepted": [
+      "David Trezeguet",
+      "david trezeguet",
+      "trezeguet"
+    ]
+  },
+  {
+    "id": "elite-13",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu EURO 2004?",
+    "answer": "Angelos Charisteas",
+    "accepted": [
+      "Angelos Charisteas",
+      "angelos charisteas",
+      "charisteas"
+    ]
+  },
+  {
+    "id": "elite-14",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu EURO 2016?",
+    "answer": "Éder",
+    "accepted": [
+      "Éder",
+      "eder"
+    ]
+  },
+  {
+    "id": "elite-15",
+    "level": "elite",
+    "question": "Ko je postigao pobjednički gol u finalu EURO 2020?",
+    "answer": "Nije bilo pobjedničkog gola u igri; Italija je slavila na penale",
+    "accepted": [
+      "Nije bilo pobjedničkog gola u igri; Italija je slavila na penale",
+      "penali",
+      "nije bilo"
+    ]
+  },
+  {
+    "id": "elite-16",
+    "level": "elite",
+    "question": "Koji igrač je postigao dva gola za Francusku u finalu SP 1998?",
+    "answer": "Zinedine Zidane",
+    "accepted": [
+      "Zinedine Zidane",
+      "zinedine zidane",
+      "zidane"
+    ]
+  },
+  {
+    "id": "elite-17",
+    "level": "elite",
+    "question": "Koji igrač je postigao hat-trick u finalu SP 1966?",
+    "answer": "Geoff Hurst",
+    "accepted": [
+      "Geoff Hurst",
+      "geoff hurst",
+      "hurst"
+    ]
+  },
+  {
+    "id": "elite-18",
+    "level": "elite",
+    "question": "Koji igrač je postigao hat-trick u finalu SP 2022?",
+    "answer": "Kylian Mbappé",
+    "accepted": [
+      "Kylian Mbappé",
+      "kylian mbappe",
+      "mbappe"
+    ]
+  },
+  {
+    "id": "elite-19",
+    "level": "elite",
+    "question": "Koji igrač je promašio odlučujući penal Italije u finalu SP 1994?",
+    "answer": "Roberto Baggio",
+    "accepted": [
+      "Roberto Baggio",
+      "roberto baggio",
+      "baggio"
+    ]
+  },
+  {
+    "id": "elite-20",
+    "level": "elite",
+    "question": "Koji igrač je dobio crveni karton u finalu SP 2006?",
+    "answer": "Zinedine Zidane",
+    "accepted": [
+      "Zinedine Zidane",
+      "zinedine zidane",
+      "zidane"
+    ]
+  },
+  {
+    "id": "elite-21",
+    "level": "elite",
+    "question": "Koji je jedini golman osvojio Zlatnu loptu u modernoj eri prije 2020?",
+    "answer": "Lev Jašin",
+    "accepted": [
+      "Lev Jašin",
+      "lev yashin",
+      "lev jasjin",
+      "yashin"
+    ]
+  },
+  {
+    "id": "elite-22",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1995 kao prvi Afrikanac?",
+    "answer": "George Weah",
+    "accepted": [
+      "George Weah",
+      "george weah",
+      "weah"
+    ]
+  },
+  {
+    "id": "elite-23",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1994?",
+    "answer": "Hristo Stoichkov",
+    "accepted": [
+      "Hristo Stoichkov",
+      "hristo stoichkov",
+      "stoichkov"
+    ]
+  },
+  {
+    "id": "elite-24",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1993?",
+    "answer": "Roberto Baggio",
+    "accepted": [
+      "Roberto Baggio",
+      "roberto baggio",
+      "baggio"
+    ]
+  },
+  {
+    "id": "elite-25",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1991?",
+    "answer": "Jean-Pierre Papin",
+    "accepted": [
+      "Jean-Pierre Papin",
+      "jean pierre papin",
+      "papin"
+    ]
+  },
+  {
+    "id": "elite-26",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1986?",
+    "answer": "Igor Belanov",
+    "accepted": [
+      "Igor Belanov",
+      "igor belanov",
+      "belanov"
+    ]
+  },
+  {
+    "id": "elite-27",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1984?",
+    "answer": "Michel Platini",
+    "accepted": [
+      "Michel Platini",
+      "michel platini",
+      "platini"
+    ]
+  },
+  {
+    "id": "elite-28",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1983?",
+    "answer": "Michel Platini",
+    "accepted": [
+      "Michel Platini",
+      "michel platini",
+      "platini"
+    ]
+  },
+  {
+    "id": "elite-29",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1982?",
+    "answer": "Paolo Rossi",
+    "accepted": [
+      "Paolo Rossi",
+      "paolo rossi",
+      "rossi"
+    ]
+  },
+  {
+    "id": "elite-30",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1978?",
+    "answer": "Kevin Keegan",
+    "accepted": [
+      "Kevin Keegan",
+      "kevin keegan",
+      "keegan"
+    ]
+  },
+  {
+    "id": "elite-31",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1974?",
+    "answer": "Johan Cruyff",
+    "accepted": [
+      "Johan Cruyff",
+      "johan cruyff",
+      "cruyff"
+    ]
+  },
+  {
+    "id": "elite-32",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1970?",
+    "answer": "Gerd Müller",
+    "accepted": [
+      "Gerd Müller",
+      "gerd muller",
+      "muller"
+    ]
+  },
+  {
+    "id": "elite-33",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1969?",
+    "answer": "Gianni Rivera",
+    "accepted": [
+      "Gianni Rivera",
+      "gianni rivera",
+      "rivera"
+    ]
+  },
+  {
+    "id": "elite-34",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1966?",
+    "answer": "Bobby Charlton",
+    "accepted": [
+      "Bobby Charlton",
+      "bobby charlton",
+      "charlton"
+    ]
+  },
+  {
+    "id": "elite-35",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1964?",
+    "answer": "Denis Law",
+    "accepted": [
+      "Denis Law",
+      "denis law"
+    ]
+  },
+  {
+    "id": "elite-36",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1961?",
+    "answer": "Omar Sívori",
+    "accepted": [
+      "Omar Sívori",
+      "omar sivori",
+      "sivori"
+    ]
+  },
+  {
+    "id": "elite-37",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1958?",
+    "answer": "Raymond Kopa",
+    "accepted": [
+      "Raymond Kopa",
+      "raymond kopa",
+      "kopa"
+    ]
+  },
+  {
+    "id": "elite-38",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1957?",
+    "answer": "Alfredo Di Stéfano",
+    "accepted": [
+      "Alfredo Di Stéfano",
+      "alfredo di stefano",
+      "di stefano"
+    ]
+  },
+  {
+    "id": "elite-39",
+    "level": "elite",
+    "question": "Koji igrač je osvojio Zlatnu loptu 1956?",
+    "answer": "Stanley Matthews",
+    "accepted": [
+      "Stanley Matthews",
+      "stanley matthews",
+      "matthews"
+    ]
+  },
+  {
+    "id": "elite-40",
+    "level": "elite",
+    "question": "Koji klub je osvojio prvi Interkontinentalni kup 1960?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "elite-41",
+    "level": "elite",
+    "question": "Koji klub je osvojio prvi UEFA Superkup 1973?",
+    "answer": "Ajax",
+    "accepted": [
+      "Ajax",
+      "ajax"
+    ]
+  },
+  {
+    "id": "elite-42",
+    "level": "elite",
+    "question": "Koji klub je osvojio prvi Kup UEFA 1972?",
+    "answer": "Tottenham Hotspur",
+    "accepted": [
+      "Tottenham Hotspur",
+      "tottenham",
+      "tottenham hotspur"
+    ]
+  },
+  {
+    "id": "elite-43",
+    "level": "elite",
+    "question": "Koji klub je osvojio prvi Kup pobjednika kupova 1961?",
+    "answer": "Fiorentina",
+    "accepted": [
+      "Fiorentina",
+      "fiorentina"
+    ]
+  },
+  {
+    "id": "elite-44",
+    "level": "elite",
+    "question": "Koji klub je osvojio prvi FIFA Svjetski klupski kup 2000?",
+    "answer": "Corinthians",
+    "accepted": [
+      "Corinthians",
+      "corinthians"
+    ]
+  },
+  {
+    "id": "elite-45",
+    "level": "elite",
+    "question": "Koji klub je osvojio posljednje izdanje Kupa pobjednika kupova 1999?",
+    "answer": "Lazio",
+    "accepted": [
+      "Lazio",
+      "lazio"
+    ]
+  },
+  {
+    "id": "elite-46",
+    "level": "elite",
+    "question": "Koji klub je osvojio posljednje izdanje Kupa UEFA prije rebrendiranja 2009?",
+    "answer": "Shakhtar Donetsk",
+    "accepted": [
+      "Shakhtar Donetsk",
+      "shakhtar",
+      "shakhtar donetsk"
+    ]
+  },
+  {
+    "id": "elite-47",
+    "level": "elite",
+    "question": "Koji klub je osvojio prvo izdanje UEFA Europa League 2009/10?",
+    "answer": "Atlético Madrid",
+    "accepted": [
+      "Atlético Madrid",
+      "atletico madrid",
+      "atletico"
+    ]
+  },
+  {
+    "id": "elite-48",
+    "level": "elite",
+    "question": "Koji klub je osvojio prvu sezonu Konferencijske lige 2021/22?",
+    "answer": "Roma",
+    "accepted": [
+      "Roma",
+      "roma",
+      "as roma"
+    ]
+  },
+  {
+    "id": "elite-49",
+    "level": "elite",
+    "question": "Koji trener je osvojio tri uzastopne Lige prvaka s Real Madridom kao glavni trener?",
+    "answer": "Zinedine Zidane",
+    "accepted": [
+      "Zinedine Zidane",
+      "zinedine zidane",
+      "zidane"
+    ]
+  },
+  {
+    "id": "elite-50",
+    "level": "elite",
+    "question": "Koji trener je osvojio Kup evropskih šampiona s Nottingham Forestom 1979. i 1980?",
+    "answer": "Brian Clough",
+    "accepted": [
+      "Brian Clough",
+      "brian clough",
+      "clough"
+    ]
+  },
+  {
+    "id": "elite-51",
+    "level": "elite",
+    "question": "Koji trener je vodio Steauu do evropske titule 1986?",
+    "answer": "Emerich Jenei",
+    "accepted": [
+      "Emerich Jenei",
+      "emerich jenei",
+      "jenei"
+    ]
+  },
+  {
+    "id": "elite-52",
+    "level": "elite",
+    "question": "Koji golman je odbranio četiri penala u raspucavanju finala Kupa evropskih šampiona 1986?",
+    "answer": "Helmuth Duckadam",
+    "accepted": [
+      "Helmuth Duckadam",
+      "helmuth duckadam",
+      "duckadam"
+    ]
+  },
+  {
+    "id": "elite-53",
+    "level": "elite",
+    "question": "Koji klub je pobijedio Barcelonu 4:0 u polufinalu Lige prvaka 2013?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "elite-54",
+    "level": "elite",
+    "question": "Koji klub je pobijedio Real Madrid 4:0 na Bernabéuu u Ligi prvaka 2022/23?",
+    "answer": "Manchester City",
+    "accepted": [
+      "Manchester City",
+      "manchester city",
+      "man city"
+    ]
+  },
+  {
+    "id": "elite-55",
+    "level": "elite",
+    "question": "Koji klub je pobijedio PSG nakon poraza 0:4 u prvom meču osmine finala Lige prvaka 2017?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "barcelona"
+    ]
+  },
+  {
+    "id": "elite-56",
+    "level": "elite",
+    "question": "Koji klub je pobijedio Milan nakon zaostatka 0:3 na poluvremenu finala Lige prvaka 2005?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "elite-57",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički penal u finalu Lige prvaka 2008?",
+    "answer": "Nije bilo pobjedničkog penala; John Terry je promašio za Chelsea, a Anelka također",
+    "accepted": [
+      "Nije bilo pobjedničkog penala; John Terry je promašio za Chelsea, a Anelka također",
+      "nema",
+      "penali"
+    ]
+  },
+  {
+    "id": "elite-58",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala Lige prvaka 1999?",
+    "answer": "Ole Gunnar Solskjær",
+    "accepted": [
+      "Ole Gunnar Solskjær",
+      "ole gunnar solskjaer",
+      "solskjaer"
+    ]
+  },
+  {
+    "id": "elite-59",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala Lige prvaka 2004?",
+    "answer": "Dmitri Alenichev nije postigao pobjednički; Carlos Alberto postigao je prvi gol, Deco drugi, Alenichev treći",
+    "accepted": [
+      "Dmitri Alenichev nije postigao pobjednički; Carlos Alberto postigao je prvi gol, Deco drugi, Alenichev treći",
+      "carlos alberto",
+      "deco",
+      "dmitri alenichev"
+    ]
+  },
+  {
+    "id": "elite-60",
+    "level": "elite",
+    "question": "Koji igrač je postigao jedini gol finala Lige prvaka 2008 u regularnom vremenu?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "elite-61",
+    "level": "elite",
+    "question": "Koji igrač je postigao jedini gol finala Lige prvaka 2010?",
+    "answer": "Diego Milito",
+    "accepted": [
+      "Diego Milito",
+      "diego milito",
+      "milito"
+    ]
+  },
+  {
+    "id": "elite-62",
+    "level": "elite",
+    "question": "Koji igrač je postigao jedini gol finala Lige prvaka 2011?",
+    "answer": "Nije bilo jednog gola; Barcelona je pobijedila 3:1",
+    "accepted": [
+      "Nije bilo jednog gola; Barcelona je pobijedila 3:1",
+      "nema",
+      "barcelona"
+    ]
+  },
+  {
+    "id": "elite-63",
+    "level": "elite",
+    "question": "Koji igrač je postigao jedini gol finala Lige prvaka 2014 u produžecima?",
+    "answer": "Gareth Bale nije bio jedini; Ramos, Bale, Marcelo i Ronaldo su zabili",
+    "accepted": [
+      "Gareth Bale nije bio jedini; Ramos, Bale, Marcelo i Ronaldo su zabili",
+      "sergio ramos",
+      "gareth bale",
+      "marcelo",
+      "cristiano ronaldo"
+    ]
+  },
+  {
+    "id": "elite-64",
+    "level": "elite",
+    "question": "Koji igrač je postigao najbrži gol u finalu Lige prvaka?",
+    "answer": "Paolo Maldini",
+    "accepted": [
+      "Paolo Maldini",
+      "paolo maldini",
+      "maldini"
+    ]
+  },
+  {
+    "id": "elite-65",
+    "level": "elite",
+    "question": "Koji klub je izgubio najviše finala Kupa evropskih šampiona/Lige prvaka?",
+    "answer": "Juventus",
+    "accepted": [
+      "Juventus",
+      "juventus"
+    ]
+  },
+  {
+    "id": "elite-66",
+    "level": "elite",
+    "question": "Koji klub je osvojio najviše titula prvaka Engleske do 2024?",
+    "answer": "Manchester United i Liverpool",
+    "accepted": [
+      "Manchester United i Liverpool",
+      "manchester united",
+      "liverpool"
+    ]
+  },
+  {
+    "id": "elite-67",
+    "level": "elite",
+    "question": "Koji klub je osvojio najviše titula La Lige do 2024?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid",
+      "real madrid"
+    ]
+  },
+  {
+    "id": "elite-68",
+    "level": "elite",
+    "question": "Koji klub je osvojio najviše titula Serie A do 2024?",
+    "answer": "Juventus",
+    "accepted": [
+      "Juventus",
+      "juventus"
+    ]
+  },
+  {
+    "id": "elite-69",
+    "level": "elite",
+    "question": "Koji klub je osvojio najviše titula Bundeslige do 2024?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "bayern",
+      "bayern munchen",
+      "bayern munich"
+    ]
+  },
+  {
+    "id": "elite-70",
+    "level": "elite",
+    "question": "Koji klub je osvojio najviše titula Ligue 1 do 2024?",
+    "answer": "Paris Saint-Germain",
+    "accepted": [
+      "Paris Saint-Germain",
+      "psg",
+      "paris saint germain"
+    ]
+  },
+  {
+    "id": "elite-71",
+    "level": "elite",
+    "question": "Koja reprezentacija je osvojila najviše Copa América titula do 2024?",
+    "answer": "Argentina i Urugvaj",
+    "accepted": [
+      "Argentina i Urugvaj",
+      "argentina",
+      "urugvaj",
+      "uruguay"
+    ]
+  },
+  {
+    "id": "elite-72",
+    "level": "elite",
+    "question": "Koja reprezentacija je osvojila najviše Afričkih kupova nacija do 2024?",
+    "answer": "Egipat",
+    "accepted": [
+      "Egipat",
+      "egipat",
+      "egypt"
+    ]
+  },
+  {
+    "id": "elite-73",
+    "level": "elite",
+    "question": "Koja reprezentacija je osvojila najviše Azijskih kupova do 2024?",
+    "answer": "Japan",
+    "accepted": [
+      "Japan",
+      "japan"
+    ]
+  },
+  {
+    "id": "elite-74",
+    "level": "elite",
+    "question": "Koja reprezentacija je osvojila najviše CONCACAF Gold Cup titula do 2023?",
+    "answer": "Meksiko",
+    "accepted": [
+      "Meksiko",
+      "mek mexico",
+      "mexico",
+      "meksiko"
+    ]
+  },
+  {
+    "id": "elite-75",
+    "level": "elite",
+    "question": "Koji je jedini klub koji je osvojio Premier League, FA Cup i Ligu prvaka u istoj sezoni?",
+    "answer": "Manchester United (1998/99)",
+    "accepted": [
+      "Manchester United (1998/99)",
+      "manchester united",
+      "man utd"
+    ]
+  },
+  {
+    "id": "elite-76",
+    "level": "elite",
+    "question": "Koji engleski klub je prvi osvojio evropski Kup šampiona?",
+    "answer": "Manchester United nije prvi; prvi je bio Celtic 1967",
+    "accepted": [
+      "Manchester United nije prvi; prvi je bio Celtic 1967",
+      "celtic"
+    ]
+  },
+  {
+    "id": "elite-77",
+    "level": "elite",
+    "question": "Koji igrač je postigao gol poznat kao Božja ruka?",
+    "answer": "Diego Maradona",
+    "accepted": [
+      "Diego Maradona",
+      "diego maradona",
+      "maradona"
+    ]
+  },
+  {
+    "id": "elite-78",
+    "level": "elite",
+    "question": "Koji igrač je postigao gol poznat kao Gol vijeka 1986?",
+    "answer": "Diego Maradona",
+    "accepted": [
+      "Diego Maradona",
+      "diego maradona",
+      "maradona"
+    ]
+  },
+  {
+    "id": "elite-79",
+    "level": "elite",
+    "question": "Koji golman je poznat kao Spider-Man i branio je za Paragvaj?",
+    "answer": "José Luis Chilavert",
+    "accepted": [
+      "José Luis Chilavert",
+      "jose luis chilavert",
+      "chilavert"
+    ]
+  },
+  {
+    "id": "elite-80",
+    "level": "elite",
+    "question": "Koji odbrambeni igrač je osvojio Zlatnu loptu 2006?",
+    "answer": "Fabio Cannavaro",
+    "accepted": [
+      "Fabio Cannavaro",
+      "fabio cannavaro",
+      "cannavaro"
+    ]
+  },
+  {
+    "id": "elite-81",
+    "level": "elite",
+    "question": "Koji je prvi afrički igrač koji je osvojio Ligu prvaka kao kapiten pobjedničkog tima?",
+    "answer": "Didier Drogba",
+    "accepted": [
+      "Didier Drogba",
+      "didier drogba",
+      "drogba"
+    ]
+  },
+  {
+    "id": "elite-82",
+    "level": "elite",
+    "question": "Koji igrač je postigao pet golova za Bayern protiv Wolfsburga za manje od 9 minuta 2015?",
+    "answer": "Robert Lewandowski",
+    "accepted": [
+      "Robert Lewandowski",
+      "robert lewandowski",
+      "lewandowski"
+    ]
+  },
+  {
+    "id": "elite-83",
+    "level": "elite",
+    "question": "Koji igrač je postigao četiri gola za Real Madrid protiv Malage u 2011?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "cristiano ronaldo",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "elite-84",
+    "level": "elite",
+    "question": "Koji igrač je postigao četiri gola u polufinalu SP 2014 protiv Brazila?",
+    "answer": "Nijedan; Njemačka je pobijedila 7:1, Toni Kroos i André Schürrle dali po dva",
+    "accepted": [
+      "Nijedan; Njemačka je pobijedila 7:1, Toni Kroos i André Schürrle dali po dva",
+      "toni kroos",
+      "andre schurrle"
+    ]
+  },
+  {
+    "id": "elite-85",
+    "level": "elite",
+    "question": "Koji igrač je postigao gol za Njemačku u finalu SP 1990?",
+    "answer": "Andreas Brehme",
+    "accepted": [
+      "Andreas Brehme",
+      "andreas brehme",
+      "brehme"
+    ]
+  },
+  {
+    "id": "elite-86",
+    "level": "elite",
+    "question": "Koji igrač je postigao gol za Italiju u finalu SP 1982?",
+    "answer": "Marco Tardelli, Antonio Cabrini i Alessandro Altobelli",
+    "accepted": [
+      "Marco Tardelli, Antonio Cabrini i Alessandro Altobelli",
+      "marco tardelli",
+      "antonio cabrini",
+      "alessandro altobelli"
+    ]
+  },
+  {
+    "id": "elite-87",
+    "level": "elite",
+    "question": "Koji igrač je postigao jedini gol finala SP 1958 za Švedsku?",
+    "answer": "Nils Liedholm",
+    "accepted": [
+      "Nils Liedholm",
+      "nils liedholm",
+      "liedholm"
+    ]
+  },
+  {
+    "id": "elite-88",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 1962?",
+    "answer": "Amarildo, Zito i Vavá su postigli golove za Brazil; nema jednog pobjedničkog strijelca",
+    "accepted": [
+      "Amarildo, Zito i Vavá su postigli golove za Brazil; nema jednog pobjedničkog strijelca",
+      "amarildo",
+      "zito",
+      "vava"
+    ]
+  },
+  {
+    "id": "elite-89",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 1970?",
+    "answer": "Carlos Alberto",
+    "accepted": [
+      "Carlos Alberto",
+      "carlos alberto"
+    ]
+  },
+  {
+    "id": "elite-90",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 1978?",
+    "answer": "Mario Kempes",
+    "accepted": [
+      "Mario Kempes",
+      "mario kempes",
+      "kempes"
+    ]
+  },
+  {
+    "id": "elite-91",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 1982?",
+    "answer": "Alessandro Altobelli",
+    "accepted": [
+      "Alessandro Altobelli",
+      "alessandro altobelli",
+      "altobelli"
+    ]
+  },
+  {
+    "id": "elite-92",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 1986?",
+    "answer": "Jorge Burruchaga",
+    "accepted": [
+      "Jorge Burruchaga",
+      "jorge burruchaga",
+      "burruchaga"
+    ]
+  },
+  {
+    "id": "elite-93",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 1990?",
+    "answer": "Andreas Brehme",
+    "accepted": [
+      "Andreas Brehme",
+      "andreas brehme",
+      "brehme"
+    ]
+  },
+  {
+    "id": "elite-94",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 1998?",
+    "answer": "Zinedine Zidane",
+    "accepted": [
+      "Zinedine Zidane",
+      "zinedine zidane",
+      "zidane"
+    ]
+  },
+  {
+    "id": "elite-95",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 2002?",
+    "answer": "Ronaldo Nazário",
+    "accepted": [
+      "Ronaldo Nazário",
+      "ronaldo nazario",
+      "ronaldo"
+    ]
+  },
+  {
+    "id": "elite-96",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 2006?",
+    "answer": "Fabio Grosso nije postigao jedini; Italija je pobijedila penalima",
+    "accepted": [
+      "Fabio Grosso nije postigao jedini; Italija je pobijedila penalima",
+      "penali",
+      "italija"
+    ]
+  },
+  {
+    "id": "elite-97",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 2014?",
+    "answer": "Mario Götze",
+    "accepted": [
+      "Mario Götze",
+      "mario gotze",
+      "gotze"
+    ]
+  },
+  {
+    "id": "elite-98",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 2018?",
+    "answer": "Nije bilo jednog pobjedničkog gola; Francuska je pobijedila 4:2",
+    "accepted": [
+      "Nije bilo jednog pobjedničkog gola; Francuska je pobijedila 4:2",
+      "nema",
+      "francuska"
+    ]
+  },
+  {
+    "id": "elite-99",
+    "level": "elite",
+    "question": "Koji igrač je postigao pobjednički gol finala SP 2022?",
+    "answer": "Nije bilo jednog pobjedničkog gola; odlučivali su penali",
+    "accepted": [
+      "Nije bilo jednog pobjedničkog gola; odlučivali su penali",
+      "penali",
+      "nema"
+    ]
+  },
+  {
+    "id": "elite-100",
+    "level": "elite",
+    "question": "Ko je osvojio Zlatnu loptu 1981?",
+    "answer": "Karl-Heinz Rummenigge",
+    "accepted": [
+      "Karl-Heinz Rummenigge",
+      "karl heinz rummenigge",
+      "rummenigge"
+    ]
+  },
+  {
+    "id": "easy-extra-1",
+    "level": "easy",
+    "question": "Koji je igrač nastupao i za Barcelonu i za Real Madrid?",
+    "answer": "Luís Figo",
+    "accepted": [
+      "Luís Figo",
+      "Luis Figo",
+      "Ronaldo Nazário",
+      "Ronaldo Nazario",
+      "Michael Laudrup",
+      "Luis Enrique",
+      "Javier Saviola",
+      "Samuel Eto'o",
+      "Samuel Eto’o"
+    ]
+  },
+  {
+    "id": "easy-extra-2",
+    "level": "easy",
+    "question": "Koji je igrač nastupao i za Manchester United i za Real Madrid?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "David Beckham",
+      "Ruud van Nistelrooy"
+    ]
+  },
+  {
+    "id": "easy-extra-3",
+    "level": "easy",
+    "question": "Koji je igrač nastupao i za Barcelonu i za PSG?",
+    "answer": "Neymar",
+    "accepted": [
+      "Neymar",
+      "Dani Alves",
+      "Ronaldinho"
+    ]
+  },
+  {
+    "id": "easy-extra-4",
+    "level": "easy",
+    "question": "Koji je igrač nastupao i za Liverpool i za Chelsea?",
+    "answer": "Fernando Torres",
+    "accepted": [
+      "Fernando Torres",
+      "Daniel Sturridge",
+      "Yossi Benayoun"
+    ]
+  },
+  {
+    "id": "easy-extra-5",
+    "level": "easy",
+    "question": "Koji je igrač nastupao i za Bayern München i za Real Madrid?",
+    "answer": "Toni Kroos",
+    "accepted": [
+      "Toni Kroos",
+      "Arjen Robben",
+      "Xabi Alonso",
+      "James Rodríguez",
+      "James Rodriguez"
+    ]
+  },
+  {
+    "id": "easy-extra-6",
+    "level": "easy",
+    "question": "Ko je osvojio Zlatnu loptu 2024. godine?",
+    "answer": "Rodri",
+    "accepted": [
+      "Rodri"
+    ]
+  },
+  {
+    "id": "easy-extra-7",
+    "level": "easy",
+    "question": "Ko je osvojio Zlatnu loptu 2023. godine?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "Messi"
+    ]
+  },
+  {
+    "id": "easy-extra-8",
+    "level": "easy",
+    "question": "Koji klub je osvojio Ligu prvaka 2024. godine?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid"
+    ]
+  },
+  {
+    "id": "easy-extra-9",
+    "level": "easy",
+    "question": "Koji klub je osvojio Evropsku ligu 2024. godine?",
+    "answer": "Atalanta",
+    "accepted": [
+      "Atalanta"
+    ]
+  },
+  {
+    "id": "easy-extra-10",
+    "level": "easy",
+    "question": "Koji klub je osvojio Ligu prvaka 2023. godine?",
+    "answer": "Manchester City",
+    "accepted": [
+      "Manchester City",
+      "Man City"
+    ]
+  },
+  {
+    "id": "medium-extra-1",
+    "level": "medium",
+    "question": "Koji je igrač nastupao i za Arsenal i za Chelsea?",
+    "answer": "Petr Čech",
+    "accepted": [
+      "Petr Čech",
+      "Petr Cech",
+      "Ashley Cole",
+      "Olivier Giroud",
+      "Cesc Fàbregas",
+      "Cesc Fabregas"
+    ]
+  },
+  {
+    "id": "medium-extra-2",
+    "level": "medium",
+    "question": "Koji je igrač nastupao i za Inter i za AC Milan?",
+    "answer": "Zlatan Ibrahimović",
+    "accepted": [
+      "Zlatan Ibrahimović",
+      "Zlatan Ibrahimovic",
+      "Andrea Pirlo",
+      "Ronaldo Nazário",
+      "Ronaldo Nazario",
+      "Clarence Seedorf"
+    ]
+  },
+  {
+    "id": "medium-extra-3",
+    "level": "medium",
+    "question": "Koji je igrač nastupao i za Juventus i za Inter?",
+    "answer": "Andrea Pirlo",
+    "accepted": [
+      "Andrea Pirlo",
+      "Zlatan Ibrahimović",
+      "Zlatan Ibrahimovic",
+      "Patrick Vieira",
+      "Roberto Baggio"
+    ]
+  },
+  {
+    "id": "medium-extra-4",
+    "level": "medium",
+    "question": "Koji je igrač nastupao i za Manchester City i za Manchester United?",
+    "answer": "Carlos Tévez",
+    "accepted": [
+      "Carlos Tévez",
+      "Carlos Tevez",
+      "Peter Schmeichel",
+      "Owen Hargreaves"
+    ]
+  },
+  {
+    "id": "medium-extra-5",
+    "level": "medium",
+    "question": "Koji je igrač nastupao i za Bayern München i za Borussiju Dortmund?",
+    "answer": "Robert Lewandowski",
+    "accepted": [
+      "Robert Lewandowski",
+      "Mario Götze",
+      "Mario Gotze",
+      "Mats Hummels"
+    ]
+  },
+  {
+    "id": "medium-extra-6",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2022. godine?",
+    "answer": "Karim Benzema",
+    "accepted": [
+      "Karim Benzema"
+    ]
+  },
+  {
+    "id": "medium-extra-7",
+    "level": "medium",
+    "question": "Ko je osvojio Zlatnu loptu 2018. godine?",
+    "answer": "Luka Modrić",
+    "accepted": [
+      "Luka Modrić",
+      "Luka Modric"
+    ]
+  },
+  {
+    "id": "medium-extra-8",
+    "level": "medium",
+    "question": "Koji klub je osvojio Ligu prvaka 2022. godine?",
+    "answer": "Real Madrid",
+    "accepted": [
+      "Real Madrid"
+    ]
+  },
+  {
+    "id": "medium-extra-9",
+    "level": "medium",
+    "question": "Koji klub je osvojio Evropsku ligu 2023. godine?",
+    "answer": "Sevilla",
+    "accepted": [
+      "Sevilla",
+      "Seville"
+    ]
+  },
+  {
+    "id": "medium-extra-10",
+    "level": "medium",
+    "question": "Koji klub je osvojio Evropsku ligu 2022. godine?",
+    "answer": "Eintracht Frankfurt",
+    "accepted": [
+      "Eintracht Frankfurt",
+      "Frankfurt"
+    ]
+  },
+  {
+    "id": "hard-extra-1",
+    "level": "hard",
+    "question": "Koji je igrač nastupao i za Chelsea i za Real Madrid?",
+    "answer": "Eden Hazard",
+    "accepted": [
+      "Eden Hazard",
+      "Arjen Robben",
+      "Álvaro Morata",
+      "Alvaro Morata"
+    ]
+  },
+  {
+    "id": "hard-extra-2",
+    "level": "hard",
+    "question": "Koji je igrač nastupao i za Barcelonu i za Inter?",
+    "answer": "Samuel Eto'o",
+    "accepted": [
+      "Samuel Eto'o",
+      "Samuel Eto’o",
+      "Ronaldo Nazário",
+      "Ronaldo Nazario",
+      "Luis Figo",
+      "Thiago Motta"
+    ]
+  },
+  {
+    "id": "hard-extra-3",
+    "level": "hard",
+    "question": "Koji je igrač nastupao i za Liverpool i za Real Madrid?",
+    "answer": "Xabi Alonso",
+    "accepted": [
+      "Xabi Alonso",
+      "Álvaro Arbeloa",
+      "Alvaro Arbeloa",
+      "Steve McManaman"
+    ]
+  },
+  {
+    "id": "hard-extra-4",
+    "level": "hard",
+    "question": "Koji je igrač nastupao i za Manchester United i za Juventus?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "Paul Pogba",
+      "Patrice Evra"
+    ]
+  },
+  {
+    "id": "hard-extra-5",
+    "level": "hard",
+    "question": "Koji je igrač nastupao i za Bayern München i za Chelsea?",
+    "answer": "Arjen Robben",
+    "accepted": [
+      "Arjen Robben",
+      "Michael Ballack",
+      "Claudio Pizarro"
+    ]
+  },
+  {
+    "id": "hard-extra-6",
+    "level": "hard",
+    "question": "Ko je osvojio Zlatnu loptu 2016. godine?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ]
+  },
+  {
+    "id": "hard-extra-7",
+    "level": "hard",
+    "question": "Ko je osvojio Zlatnu loptu 2014. godine?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo"
+    ]
+  },
+  {
+    "id": "hard-extra-8",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 2015. godine?",
+    "answer": "Barcelona",
+    "accepted": [
+      "Barcelona",
+      "FC Barcelona"
+    ]
+  },
+  {
+    "id": "hard-extra-9",
+    "level": "hard",
+    "question": "Koji klub je osvojio Evropsku ligu 2019. godine?",
+    "answer": "Chelsea",
+    "accepted": [
+      "Chelsea"
+    ]
+  },
+  {
+    "id": "hard-extra-10",
+    "level": "hard",
+    "question": "Koji klub je osvojio Ligu prvaka 2010. godine?",
+    "answer": "Inter",
+    "accepted": [
+      "Inter",
+      "Internazionale",
+      "Inter Milan"
+    ]
+  },
+  {
+    "id": "elite-extra-1",
+    "level": "elite",
+    "question": "Koji je igrač nastupao i za Real Madrid i za Atlético Madrid?",
+    "answer": "Thibaut Courtois",
+    "accepted": [
+      "Thibaut Courtois",
+      "Álvaro Morata",
+      "Alvaro Morata",
+      "Sergio Reguilón",
+      "Sergio Reguilon"
+    ]
+  },
+  {
+    "id": "elite-extra-2",
+    "level": "elite",
+    "question": "Koji je igrač nastupao i za Juventus i za Real Madrid?",
+    "answer": "Cristiano Ronaldo",
+    "accepted": [
+      "Cristiano Ronaldo",
+      "Zinedine Zidane",
+      "Álvaro Morata",
+      "Alvaro Morata",
+      "Gonzalo Higuaín",
+      "Gonzalo Higuain"
+    ]
+  },
+  {
+    "id": "elite-extra-3",
+    "level": "elite",
+    "question": "Koji je igrač nastupao i za Arsenal i za Barcelona?",
+    "answer": "Thierry Henry",
+    "accepted": [
+      "Thierry Henry",
+      "Alex Song",
+      "Cesc Fàbregas",
+      "Cesc Fabregas"
+    ]
+  },
+  {
+    "id": "elite-extra-4",
+    "level": "elite",
+    "question": "Koji je igrač nastupao i za Chelsea i za Bayern München?",
+    "answer": "Michael Ballack",
+    "accepted": [
+      "Michael Ballack",
+      "Arjen Robben"
+    ]
+  },
+  {
+    "id": "elite-extra-5",
+    "level": "elite",
+    "question": "Koji je igrač nastupao i za Tottenham i za Real Madrid?",
+    "answer": "Gareth Bale",
+    "accepted": [
+      "Gareth Bale",
+      "Luka Modrić",
+      "Luka Modric",
+      "Rafael van der Vaart"
+    ]
+  },
+  {
+    "id": "elite-extra-6",
+    "level": "elite",
+    "question": "Ko je osvojio Zlatnu loptu 2010. godine?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "Messi"
+    ]
+  },
+  {
+    "id": "elite-extra-7",
+    "level": "elite",
+    "question": "Ko je osvojio Zlatnu loptu 2019. godine?",
+    "answer": "Lionel Messi",
+    "accepted": [
+      "Lionel Messi",
+      "Messi"
+    ]
+  },
+  {
+    "id": "elite-extra-8",
+    "level": "elite",
+    "question": "Koji klub je osvojio Ligu prvaka 2013. godine?",
+    "answer": "Bayern München",
+    "accepted": [
+      "Bayern München",
+      "Bayern Munich",
+      "Bayern"
+    ]
+  },
+  {
+    "id": "elite-extra-9",
+    "level": "elite",
+    "question": "Koji klub je osvojio Evropsku ligu 2017. godine?",
+    "answer": "Manchester United",
+    "accepted": [
+      "Manchester United",
+      "Man United"
+    ]
+  },
+  {
+    "id": "elite-extra-10",
+    "level": "elite",
+    "question": "Koji klub je osvojio Ligu prvaka 2005. godine?",
+    "answer": "Liverpool",
+    "accepted": [
+      "Liverpool"
+    ]
+  }
+]
